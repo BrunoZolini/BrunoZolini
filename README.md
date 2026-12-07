@@ -1,61 +1,32 @@
-## Olá 👋
+# Hi, I'm Bruno 👋
 
-<div>
-  Meu nome é <strong>Bruno Zolini</strong>, sou formado em Ciências Contábeis mas, como sempre fui apaixonado por tecnologia, resolvi fazer uma transição de carreira para trabalhar com Desenvolvimento de Software! 🚀
+**Frontend Software Engineer** · React · TypeScript · Node.js · **AI Engineering** (LLMs, RAG, AI Agents)
 
-</div>
+I build production web apps for large companies in finance and mobility. I've worked at **XP Inc.** and now **Localiza&Co**, where I focus on scalable frontend architecture and AI-assisted development.
 
+### What I work on
 
-## About me 😃
+- 🧩 **Microfrontends** with Module Federation and incremental migrations of legacy apps without disrupting users
+- 🎨 **Design systems** and white-label platforms. At XP Inc. I built a portal that let acquired brokerages launch fully branded websites on one shared codebase
+- 🤖 **AI Engineering**: postgraduate program in Applied AI Engineering, building with LLMs, RAG and agentic workflows, and using AI agents + Spec-Driven Development (SDD) daily
+- ✅ **Quality**: unit and E2E testing with Jest and Playwright, performance and accessibility
 
-  <img align="right" alt="img" src="https://cdn.discordapp.com/attachments/1071041803010191362/1071046525725179914/b0f82515-3537-482a-851f-33819fd10a95.png" 
-    width="200px"/>
+### Tech stack
 
-- 👨🏼‍💻 Sou desenvolvedor Front-end
-- 🌱 Atualmente estou trabalhando na XP Inc.; 
-- 🎮 Meus hobbies são bem diversos, gosto muito de jogos online, cozinhar e praticar esportes;
-- 💼 Estou em busca de aprimorar meus conhecimentos para me tornar um profissional completo;
-- 💬 Pergunte-me sobre qualquer coisa, adoro conversar sobre diversos assuntos;
-- 📫 Para contato, envie um email para **bruno.zolini@hotmail.com**.
-<!-- - 📝 Meu <a href="https://bruno-zolini.vercel.app/" target="_blank">Portfólio</a>. -->
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Webpack](https://img.shields.io/badge/Module_Federation-8DD6F9?style=flat&logo=webpack&logoColor=black)
+![styled-components](https://img.shields.io/badge/styled--components-DB7093?style=flat&logo=styledcomponents&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
+![C#](https://img.shields.io/badge/C%23/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
-## Linguagens e ferramentas 🛠️
+**AI:** LLMs · RAG · AI Agents · Prompt Engineering · Spec-Driven Development
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="HTML5" width="50" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg"/> 
-  <img align="center" alt="CSS3" width="50" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" /> 
-  <img align="center" alt="JavaScript" width="50" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"/> 
-  <img align="center" alt="TypeScript" width="50" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg"/> 
-  <img align="center" alt="Jest" width="50" height="40"  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg"/>
-  <img align="center" alt="React" width="50" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg"/> 
-  <img align="center" alt="Redux" width="50" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg"/> 
-  <img align="center" alt="MySQL" width="50" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg"/> 
-  <img align="center" alt="Nodejs" width="50" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" /> 
-  <img align="center" alt="Linux" width="50" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg"/>
-  <img align="center" alt="Git" width="50" height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg"/> 
-  <img align="center" alt="Docker" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg">
-  <img align="center" alt="Sequelize" width="50" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sequelize/sequelize-plain-wordmark.svg">
-  <img align="center" alt="Express" width="50" height="40"src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg">
-</div>
+### Let's connect
 
-## Minhas Redes Sociais
-  
-<a href="mailto:bruno.zolini@hotmail.com" target="_blank">
-  <img alt="outlook" src="https://img.icons8.com/color/344/circled-envelope.png" width="52px" height="52px"/>
-</a>
-<a href="https://github.com/BrunoZolini" target="_blank">
-  <img src="https://cdn.iconscout.com/icon/free/png-256/github-108-438008.png" width="48px" height="48px">
-</a> 
-<a href="https://www.linkedin.com/in/bruno-zolini/" target="_blank">
-  <img src="https://i.ibb.co/Kx2GSrT/linkedin.png" width="48px" height="48px">
-</a>
-
-## GitHub Stats
-
-<p>
-    <img align="left" src="https://github-readme-stats.vercel.app/api?username=BrunoZolini&count_private=true&show_icons=true&theme=dracula&&include_all_commits=true&count_private=true&icon_color=bd93f9&title_color=bd93f9" alt="Bruno-Status" />
-</p>
-<p>
-    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BrunoZolini&layout=compact&langs_count=7&theme=dracula&title_color=bd93f9" alt="Bruno-Most-Used-Languages" />
-</p>
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-bruno--zolini-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/bruno-zolini/)
+[![Email](https://img.shields.io/badge/Email-bruno.zolini%40hotmail.com-0078D4?style=flat&logo=microsoftoutlook&logoColor=white)](mailto:bruno.zolini@hotmail.com)
